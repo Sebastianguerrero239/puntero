@@ -5,13 +5,13 @@ int num=150,a;
 int *x;
 x=&num;
 a=*x;
-printf("%d %p\n",num,a,x);
+printf("%d %d %p\n",num,a,x);
 
 float pi=3.1415,decimal;
 float *ptrF;
 ptrF=&pi;
 decimal=*ptrF;
-printf("%f %p",pi,decimal,ptrF);
+printf("%.3f %.3f %p",pi,decimal,ptrF);
 
 
 
